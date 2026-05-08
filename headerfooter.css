@@ -1,0 +1,129 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    box-sizing: border-box;
+}
+
+/*Header CSS*/
+
+header {
+    width: 100%;
+    height: 75px;
+    background-color: rgb(255, 255, 255, 0.9);
+    box-shadow: 0px 4px 20px 0px rgba(0, 0, 0, 0.05);
+    display: flex;
+    align-items: center;
+    padding-right: 50px;
+    padding-left: 50px;
+    
+}
+
+.homieheader {
+    font-weight: 800;
+    color: #111827;
+    
+}
+
+.homieheader a {
+    text-decoration: none;
+    color: #111827;
+}
+
+.opretdig {
+    background: none;
+    border: none;
+    padding: 0;
+    margin: 0;
+    font: inherit;
+    cursor: pointer;
+    padding-right: 50px;
+    color: #6B7280;
+    font-weight: 600;
+}
+
+.opretdig a {
+    text-decoration: none;
+    color: #6B7280;
+}
+
+.login a {
+    text-decoration: none;
+    color: #705400;
+}
+
+.login {
+    background: none;
+    border: none;
+    padding: 0;
+    margin: 0;
+    font: inherit;
+    cursor: pointer;
+    color: #705400;
+    background-color: #FFC73A;
+    padding: 5px 25px;
+    border-radius: 12px;
+    font-weight: 600; 
+    height: 50px;
+}
+
+.knapperdiv {
+    margin-left: auto;
+    font-size: 17px;
+}
+
+
+/*Footer CSS*/
+
+.footerlinje {
+    width: 100%;
+    height: 2px;
+    background-color: #F3F4F6;
+}
+
+.footerflex {
+    background-color: white;
+    display: flex;
+    flex-direction: row;
+    height: auto;
+    padding-left: 100px;
+    padding-right: 100px;
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+
+.footerleft {
+    display: flex;
+    flex-direction: column;
+}
+
+.footerright {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.footerrightflex {
+    display: flex;
+    margin-left: auto;
+    gap: 50px;
+}
+
+#homiefooter {
+    font-weight: 600;
+    padding-bottom: 20px;
+    font-size: 25px;
+}
+
+#copyright {
+    color: #9CA3AF;
+}
+
+#udforsk {
+    color: #201B12;
+    font-weight: 500;
+}
+
+#footerlinks {
+    color: #9CA3AF;
+}

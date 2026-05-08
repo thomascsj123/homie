@@ -1,0 +1,614 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-farve: #FFC73A;
+    --overskrift-farve: #201B12;
+    --tekst-farve: #5D5F5F;
+    --overskrift-size: 4em;
+    --underteskt-line-height: 40px;
+    --undertekst-size: 25px;
+}
+
+.forsidesektion {
+    background-image: url(img/forsidebillede.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+  
+    height: 750px;
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.forsideheader {
+    padding-top: 20px;
+    padding-left: 50px;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    display: flex;
+    align-items: center;
+    
+    position: absolute;
+    top: 20px;
+    
+    width: 100%;
+    
+}
+
+.homielogo {
+    color: white;
+    font-size: 2.5em;
+    font-weight: 600;
+}
+
+.knapper {
+    margin-left: auto;
+    margin-right: 50px;
+    font-size: 1.5em;
+    
+}
+
+.opretdig {
+    background: none;
+    border: none;
+    padding: 0;
+    margin: 0;
+    font: inherit;
+    cursor: pointer;
+    padding-right: 50px;
+    color: white;
+    font-weight: 600;
+}
+
+.opretdig a{
+    text-decoration: none;
+    color: white;
+}
+
+.login {
+    background: none;
+    border: none;
+    padding: 0;
+    margin: 0;
+    font: inherit;
+    cursor: pointer;
+    color: white;
+    background-color: #FFC73A;
+    padding: 8px 25px;
+    border-radius: 30px;
+    font-weight: 600;   
+}
+
+.login a{
+    text-decoration: none;
+    color: white;
+}
+
+.forsidetekst {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.forsideh1 {
+    text-align: center;
+    color:  white;
+    letter-spacing: 3px;
+    font-size: 4em;
+}
+
+.forsideh3 {
+    text-align: center;
+    color:  white;
+    letter-spacing: 3px;
+    font-size: 35px;
+    padding-top: 20px;
+}
+
+.vector {
+    align-self: center;
+    padding-top: 10px;
+}
+
+
+
+
+.undersektionbaggrund {
+    background-color: #FFF8F2;
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.sådanvirkerdet {
+    color: #201B12;
+    padding-top: 100px;
+    font-size: var(--overskrift-size);
+}
+
+.undersektiontekst {
+    padding-top: 25px;
+    color: #5D5F5F;
+    text-align: center;
+    font-size: 25px;
+    line-height: var(--underteskt-line-height);
+}
+
+.whiteboxes {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+
+.whitebox {
+    background-color: white;
+    width: 480px;
+    height: 350px;
+    border-radius: 12px;
+    border: 1px solid rgba(236, 225, 210, 0.3);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.03);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+
+.boxoverskrift {
+    color: var(--overskrift-farve);
+    font-size: 30px;
+    font-weight: 600;
+    padding-top: 20px;
+    letter-spacing: 2px;
+}
+
+.boxundertekst {
+    color: var(--tekst-farve);
+    text-align: center;
+    padding-top: 15px;
+    font-size: 20px;
+    line-height: 35px;
+}
+
+.boximg {
+    width: 75px;
+    height: auto;
+    margin-top: 50px;
+}
+
+.hvorfor-sektion {
+    background-color: #FDF2E3;
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    padding-left: 150px;
+    padding-right: 150px;
+    
+}
+
+.hvorfor-h1 {
+    color: var(--overskrift-farve);
+    font-size: var(--overskrift-size);
+    padding-top: 100px;
+}
+
+.hvorfor-p {
+    color: var(--tekst-farve);
+    line-height: var(--underteskt-line-height);
+    font-size: var(--undertekst-size);
+    padding-top: 30px;
+}
+
+.boxgrid {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    padding-top: 100px;
+    gap: 50px;
+}
+
+.hvidbox {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    flex: 2;
+    height: 500px;
+    background-color: white;
+    border-radius: 12px;
+
+    border: 1px solid rgba(236, 225, 210, 0.3);
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.hvidbokstekst {
+    display: flex;
+    flex-direction: column;
+    
+}
+
+.gul-linje {
+    background-color: rgb(255, 199, 58, 0.2);
+    width: fit-content;
+    border-radius: 100px;
+}
+
+.intelligentmatching {
+    padding: 8px 15px;
+    color: #5B4300;
+    font-size: 15px;
+    
+}
+
+#hvidboksoverskrift {
+    color: var(--overskrift-farve);
+    font-size: 35px;
+    font-weight: 600;
+    padding-top: 20px;
+}
+
+#hvidboksundertekst {
+    color: var(--tekst-farve);
+    line-height: 35px;
+    font-size: 23px;
+    padding-top: 30px;
+    
+}
+
+.hvidboksbillede img {
+   height: auto;
+   width: 340px;
+}
+
+.gulbox {
+    display: flex;
+    flex-direction: column;
+    padding-left: 35px;
+    padding-right: 35px;
+    padding-top: 35px;
+    flex: 1;
+    height: 500px;
+    background-color: var(--primary-farve);
+    border-radius: 12px;
+
+    border: 1px solid rgb(120, 90, 0, 0.1);
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.gulbox img {
+    width: 65px;
+    height: auto;
+    padding-bottom: 45px;
+}
+
+.gulboxoverskrift {
+    color: #705400;
+    font-size: 30px;
+    font-weight: 600;
+}
+
+.gulboxunderskrift {
+    color: rgb(112, 84, 0, 0.8);
+    line-height: 35px;
+    padding-top: 20px;
+    font-size: 20px;
+    padding-bottom: 30px;
+}
+
+.linje {
+    width: 100%;
+    height: 2px;
+    background-color: rgb(112, 84, 0, 0.1);
+    align-self: center;
+}
+
+.prøvnu {
+    display: flex;
+    background: none;
+    border: none;
+    padding: 0;
+    margin: 0;
+    font: inherit;
+    cursor: pointer;
+    font-size: 20px;
+    margin-top: 30px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    background-color: #705400;
+    color: white;
+    justify-content: center;
+    align-items: center;
+    border-radius: 12px;
+    
+}
+
+.boxgrid2 {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    padding-top: 40px;
+    padding-bottom: 125px;
+    gap: 50px;
+}
+
+.hvidbox2{
+    flex: 2;
+    height: 220px;
+    background-color: white;
+    border-radius: 12px;
+    
+
+    border: 1px solid rgba(236, 225, 210, 0.3);
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.hvidboxflex1 {
+    display: flex;
+    flex-direction: row;
+    padding-left: 25px;
+    padding-top: 40px;
+}
+
+.hvidboxflex2 {
+    display: flex;
+    flex-direction: row;
+    padding-left: 25px;
+    padding-top: 20px;
+    font-size: 20px;
+    color: var(--tekst-farve);
+    line-height: 25px;
+}
+
+.hvidbox2overskrift {
+    color: var(--overskrift-farve);
+    font-size: 30px;
+    font-weight: 600;
+    padding-left: 20px;
+}
+
+.sortbox {
+    flex: 3;
+    height: 220px;
+    background-color: #201B12;
+    border-radius: 12px;
+
+    border: 1px solid rgb(31, 41, 55, 1);
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.sortboxflex1 {
+    display: flex;
+    flex-direction: row;
+    padding-left: 25px;
+    padding-top: 40px;
+}
+
+.sortboxoverskrift {
+    color: white;
+    font-size: 30px;
+    font-weight: 600;
+    
+}
+
+.sortboxflex2 {
+    display: flex;
+    flex-direction: row;
+    padding-left: 25px;
+    padding-top: 20px;
+    font-size: 20px;
+    color: #9CA3AF;
+    line-height: 25px;
+}
+
+.sortboxflex2 img{
+    
+    padding-left: 35px;
+    width: 200px;
+    height: auto;
+    
+}
+
+.anmeldelser {
+    background-color: #FFF8F2;
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    padding-left: 75px;
+    padding-right: 75px;
+    
+}
+
+.anmeldelser-h1 {
+    color: var(--overskrift-farve);
+    font-size: var(--overskrift-size);
+    align-self: center;
+    padding-top: 100px;
+}
+
+.anmeldelser-p {
+    align-self: center;
+    color: var(--tekst-farve);
+    line-height: var(--underteskt-line-height);
+    font-size: var(--undertekst-size);
+    padding-top: 30px;
+}
+
+.anmeldelsesbokse {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    padding-top: 100px;
+    padding-bottom: 150px;
+}
+
+.anmeldelse {
+    background-color: white;
+    max-width: 700px;
+    width: 100%;
+    height: 250px;
+    border-radius: 12px;
+    padding: 30px 25px;
+
+    border: 1px solid rgb(235, 224, 208, 0.2);
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.04);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    
+}
+
+.anmeldelse img {
+    height: auto;
+    width: 75px;
+}
+
+#anmeldelsetekst {
+    font-style: italic;
+    padding-top: 25px;
+    font-size: 20px;
+}
+
+#person {
+    padding-top: 20px;
+    font-weight: 600;
+}
+
+#beskrivelse {
+    color: #5D5F5F;
+}
+
+.bundsektion {
+    display: flex;
+    justify-content: center;
+    background-color: white;
+    padding-top: 130px;
+    padding-bottom: 130px;
+}
+
+.sortfirkant {
+    background-color: #201B12;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    max-width: 1000px;
+    width: 100%;
+    height: 380px;
+    border-radius: 24px;
+}
+
+.sortfirkanth1 {
+    color: white;
+    font-size: 3em;
+}
+
+.sortfirkant p {
+    color: #D1D5DB;
+    font-size: 22px;
+    text-align: center;
+    padding-top: 30px;
+    line-height: var(--underteskt-line-height);
+}
+
+.sortfirkantknapper {
+    padding-top: 30px;
+    display: flex;
+    gap: 30px;
+}
+
+.komigang {
+    background: none;
+    border: none;
+    padding: 0;
+    margin: 0;
+    font: inherit;
+    cursor: pointer;
+    color: #705400;
+    background-color: #FFC73A;
+    padding: 18px 30px;
+    border-radius: 30px;
+    font-weight: 600;  
+}
+
+.sehvordan {
+    background: none;
+    border: none;
+    padding: 0;
+    margin: 0;
+    font: inherit;
+    cursor: pointer;
+    color: white;
+    background-color: #201B12;
+    padding: 18px 30px;
+    border-radius: 30px;
+    font-weight: 600;
+    border: rgb(255, 255, 255, 0.2) solid 1px;
+}
+
+.footerlinje {
+    width: 100%;
+    height: 2px;
+    background-color: #F3F4F6;
+}
+
+.footerflex {
+    background-color: white;
+    display: flex;
+    flex-direction: row;
+    height: auto;
+    padding-left: 100px;
+    padding-right: 100px;
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+
+.footerleft {
+    display: flex;
+    flex-direction: column;
+}
+
+.footerright {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.footerrightflex {
+    display: flex;
+    margin-left: auto;
+    gap: 50px;
+}
+
+#homiefooter {
+    font-weight: 600;
+    padding-bottom: 20px;
+    font-size: 25px;
+}
+
+#copyright {
+    color: #9CA3AF;
+}
+
+#udforsk {
+    color: #201B12;
+    font-weight: 500;
+}
+
+#footerlinks {
+    color: #9CA3AF;
+}
+

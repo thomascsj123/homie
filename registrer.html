@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registrer</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="headerfooter.css">
+    <link rel="stylesheet" href="registrer.css">
+</head>
+<body>
+
+    <header>
+        <h1 class="homieheader"><a href="index.html">Homie</a></h1>
+            <div class="knapperdiv">
+                <button class="opretdig"><a href="registrer.html">Opret dig</a></button>
+                <button class="login"><a href="login.html">Login</a></button>
+            </div>
+    </header>
+
+    <main>
+        <div class="regboks">
+            <h1>Velkommen til Homie</h1>
+            <p class="regboksp">Find dit næste hjem eller sælg din nuværende bolig <br>
+                nemt og gennemsigtigt.</p>
+
+                <div class="toggle-wrapper">
+                    <input type="radio" name="role" id="buyer" checked>
+                    <label for="buyer">Jeg er køber</label>
+
+                    <input type="radio" name="role" id="seller">
+                    <label for="seller">Jeg er sælger</label>
+                </div>
+
+
+
+                <div class="inputs">
+                    <p class="inputsp">Fulde navn</p>
+                    <input type="text" class="custom-input" placeholder="Fulde navn">
+
+                    <p class="inputsp">E-mail adresse</p>
+                    <input type="text" class="custom-input" placeholder="navn@eksempel.dk">
+
+                    <p class="inputsp">Adgangskode</p>
+                    <input type="text" class="custom-input" placeholder="Mindst 8 tegn">
+                </div>
+
+                <label class="checkbox-container">
+                    <input type="checkbox">
+                    <span class="checkmark"></span>
+                    <span class="label-text">
+                     Jeg accepterer Homies <a href="#">Handelsbetingelser</a> og <br><a href="#">Privatlivspolitik</a>.
+                    </span>
+                </label>
+
+                <button class="opretkonto">Opret konto</button>
+
+                <p class="konto">Har du allerede en konto? <a href="#"><span class="logindher">Log ind her</span></a></p>
+        </div>
+    </main>
+
+    <footer>
+        
+        <div class="footerlinje"></div>
+
+            <div class="footerflex">
+                <div class="footerleft">
+
+                    <p id="homiefooter">Homie</p>
+                    <p id="copyright">© 2026 Homie. Finder dit perfekte match.</p>
+                </div>
+
+                <div class="footerrightflex">
+                <div class="footerright">
+                    <p id="udforsk">UDFORSK</p>
+                    <p id="footerlinks">Find bolig</p>
+                    <p id="footerlinks">Sælg bolig</p>
+                    <p id="footerlinks">Om Homie</p>
+                </div>
+
+                <div class="footerright">
+                    <p id="udforsk">SUPPORT</p>
+                    <p id="footerlinks">Kontakt</p>
+                    <p id="footerlinks">Privatlivspolitik</p>
+                    <p id="footerlinks">Handelsbetingelser</p>
+                </div>
+                </div>
+            </div>
+
+        
+    </footer>
+    
+</body>
+</html>

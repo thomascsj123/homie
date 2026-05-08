@@ -1,0 +1,240 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    box-sizing: border-box;
+}
+
+main {
+    background-color: #FFF8F2;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+.regboks {
+    max-width: 450px;
+    width: 100%;
+    height: 800px;
+    background-color: white;
+    border-radius: 24px;
+    box-shadow: 0px 4px 40px 0px rgba(0, 0, 0, 0.06);
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    padding-top: 40px;
+    
+}
+
+.loginboks {
+    max-width: 450px;
+    width: 100%;
+    height: auto;
+    background-color: white;
+    border-radius: 24px;
+    box-shadow: 0px 4px 40px 0px rgba(0, 0, 0, 0.06);
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    padding-top: 40px;
+    padding-bottom: 40px;
+    
+}
+
+.regboksp {
+    text-align: center;
+    padding-top: 15px;
+    color: #5D5F5F;
+    font-size: 16px;
+    line-height: 25px;
+    padding-bottom: 30px;
+}
+
+.loginboksp {
+    text-align: center;
+    padding-top: 15px;
+    color: #5D5F5F;
+    font-size: 16px;
+    line-height: 25px;
+}
+
+.toggle-wrapper {
+    display: flex;
+    background: #EDE4D8;
+    padding: 4px;
+    border-radius: 12px;
+    width: fit-content;
+    gap: 4px;
+}
+
+.toggle-wrapper input {
+    display: none;
+}
+
+.toggle-wrapper label {
+    padding: 10px 50px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 500;
+    color: #666;
+    transition: all 0.5s ease;
+    font-size: 15px;
+}
+
+.toggle-wrapper input:checked + label {
+    background: white;
+    color: black;
+    box-shadow: 0px 4px 20px 0px rgba(0,0,0,0.05);
+}
+
+.inputs {
+    display: flex;
+    flex-direction: column;
+    align-self: flex-start;
+    padding-left: 30px;
+    padding-top: 50px;
+    width: 100%;
+}
+
+.inputsp {
+    color: #201B12;
+    font-weight: 600;
+    font-size: 15px;
+    padding-bottom: 10px;
+}
+
+.custom-input {
+  
+  width: 100%;
+  max-width: 400px;
+  padding: 15px 20px;
+  
+  
+  background-color: #ffffff;
+  border: 1px solid #e0d6c8;
+  border-radius: 15px;
+  
+ 
+  color: #a0aec0;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 16px;
+  outline: none;
+  margin-bottom: 20px;
+  
+  transition: border-color 0.2s ease-in-out;
+}
+
+.custom-input:focus {
+  border-color: #c5b8a5;
+}
+
+.custom-input::placeholder {
+  color: #a0aec0;
+}
+
+
+.checkbox-container {
+  display: flex;
+  align-items: flex-start; 
+  cursor: pointer;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 14px;
+  color: #4a4a4a;
+  line-height: 1.4;
+  user-select: none;
+  align-self: flex-start;
+  padding-left: 30px;
+  padding-top: 20px;
+}
+
+
+.checkbox-container input {
+  position: absolute;
+  opacity: 0;
+  cursor: pointer;
+  height: 0;
+  width: 0;
+}
+
+
+.checkmark {
+  height: 20px;
+  width: 20px;
+  background-color: transparent;
+  border: 1px solid #e0d6c8; 
+  border-radius: 6px;        
+  margin-right: 12px;
+  flex-shrink: 0;            
+  position: relative;
+  transition: all 0.2s;
+}
+
+
+.checkbox-container input:checked ~ .checkmark {
+  background-color: #fcfaf7;
+  border-color: #c5b8a5;
+}
+
+
+.checkmark:after {
+  content: "";
+  position: absolute;
+  display: none;
+  left: 6px;
+  top: 2px;
+  width: 5px;
+  height: 10px;
+  border: solid #c5b8a5;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+
+.checkbox-container input:checked ~ .checkmark:after {
+  display: block;
+}
+
+
+.label-text {
+  color: #666;
+}
+
+.label-text a {
+  color: #4a4a4a;
+  text-decoration: underline;
+  font-weight: 500;
+}
+
+.opretkonto {
+    background: none;
+    border: none;
+    padding: 0;
+    margin: 0;
+    font: inherit;
+    cursor: pointer;
+    color: #705400;
+    background-color: #FFC73A;
+    padding: 5px 25px;
+    border-radius: 12px;
+    font-weight: 600; 
+    height: 50px;
+    width: 88%;
+    margin-top: 20px;
+    
+}
+
+.konto {
+    padding-top: 30px;
+    color: #5D5F5F;
+}
+
+.logindher {
+    color: #201B12;
+    
+}
+
+.konto a {
+    text-decoration: none;
+}
