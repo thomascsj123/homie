@@ -1,0 +1,115 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-farve: #FFC73A;
+    --overskrift-farve: #201B12;
+    --tekst-farve: #5D5F5F;
+    --overskrift-size: 4em;
+    --underteskt-line-height: 40px;
+    --undertekst-size: 25px;
+}
+
+main {
+    display: flex;
+    flex-direction: row;
+}
+
+.sidebar {
+    background-color: #FDF2E3;
+    height: 100vh;
+    width: 15vw;
+    display: flex;
+    flex-direction: column;
+    padding-top: 30px;
+    padding-left: 30px;
+    padding-right: 30px;
+}
+
+.dashboard {
+    background-color: #FFF8F2;
+    height: 100vh;
+    width: 85%;
+}
+
+#homielogo {
+    color: #785A00;
+}
+
+#velkommen {
+    color: #4F4634;
+}
+
+.menu {
+    display: flex;
+    flex-direction: column;
+}
+
+.knap {
+    display: flex;
+    cursor: pointer;
+    color: #705400;
+    font-weight: 600;
+    align-items: center;
+    gap: 20px;
+
+    padding: 12px 20px;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+}
+
+.knap:hover {
+    background-color: #FFC73A;
+    
+}
+
+.menuknapper {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding-top: 100px;
+}
+
+.knap-dashboard {
+    display: flex;
+    cursor: pointer;
+    color: #705400;
+    font-weight: 600;
+    align-items: center;
+    gap: 20px;
+    background-color: #FFC73A;
+    padding: 12px 20px;
+    border-radius: 12px;
+    align-items: flex-start;
+}
+
+.bottommenu {
+    margin-top: auto;
+    padding-bottom: 40px;
+    
+
+}
+
+.bottomknap {
+    display: flex;
+    cursor: pointer;
+    color: #705400;
+    font-weight: 600;
+    align-items: center;
+    gap: 20px;
+
+    padding: 12px 20px;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+
+    
+}
+
+.bottomknap:hover {
+    background-color: #e7e7e7;
+    
+}

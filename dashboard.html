@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+    <main>
+        <div class="sidebar">
+            <h1 id="homielogo">Homie</h1>
+            <p id="velkommen">Velkommen hjem</p>
+
+            <div class="menu">
+
+                <div class="menuknapper">
+                    <div class="knap-dashboard"><img src="img/dashboard.png" alt=""><p>Dashboard</p></div>
+                    <div class="knap"><img src="img/boligjagt.png" alt=""><p>Boligjagt</p></div>
+                    <div class="knap"><img src="img/profil.png" alt=""><p>Profil</p></div>
+                </div>
+                
+                    
+            </div>
+
+                    <div class="bottommenu">
+                        <div class="bottomknap"><img src="img/indstillinger.png" alt=""><p>Indstillinger</p></div>
+                        <div class="bottomknap"><img src="img/logud.png" alt=""><p>Log ud</p></div>
+                    </div>
+
+        </div>
+
+        <div class="dashboard">
+ 
+    
+    <div class="topbar">
+        <div class="topbar-title">
+            <h2>Mit Overblik</h2>
+            <p>Find dit næste match eller administrer din bolig.</p>
+        </div>
+        <div class="topbar-user">
+            <div class="topbar-user-info">
+                <strong>Mads Nielsen</strong>
+                <span>Boligsøgende & Sælger</span>
+            </div>
+            <div class="topbar-avatar"></div>
+        </div>
+    </div>
+ 
+    
+    <div class="dashboard-content">
+ 
+        
+        <div>
+            <div class="section-heading">
+                <h3>Min Bolig</h3>
+                <span class="badge">Aktiv annonce</span>
+            </div>
+            <div class="card property-card">
+                <div class="property-image">
+                    
+                    <img src="img/husbillede.png" alt="Bolig" onerror="this.style.display='none'">
+                    <div class="matches-pill"><span>♥</span> 42 Matches</div>
+                </div>
+                <div class="property-details">
+                    <div class="property-price-row">
+                        <span class="property-price">4.250.000 kr.</span>
+                        <button class="edit-btn">
+                            <svg width="14" height="14" fill="none" viewBox="0 0 24 24"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7" stroke="#705400" stroke-width="2" stroke-linecap="round"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z" stroke="#705400" stroke-width="2" stroke-linecap="round"/></svg>
+                            Rediger
+                        </button>
+                    </div>
+                    <p class="property-address">
+                        <svg width="13" height="13" fill="none" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z" stroke="#5D5F5F" stroke-width="2"/><circle cx="12" cy="10" r="3" stroke="#5D5F5F" stroke-width="2"/></svg>
+                        Strandvejen 142, 2900 Hellerup
+                    </p>
+                    <hr class="property-divider">
+                    <div class="property-stats">
+                        <div class="property-stat">
+                            <label>Størrelse</label>
+                            <strong>145 m²</strong>
+                        </div>
+                        <div class="property-stat">
+                            <label>Værelser</label>
+                            <strong>4</strong>
+                        </div>
+                        <div class="property-stat">
+                            <label>Ejerudgift</label>
+                            <strong>4.120 kr.</strong>
+                        </div>
+                    </div>
+                    <div class="property-metrics">
+                        <div class="metric-box">
+                            <label>Visninger (7 dage)</label>
+                            <strong>1.240</strong>
+                        </div>
+                        <div class="metric-box">
+                            <label>Gemt som favorit</label>
+                            <strong>89</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+ 
+        
+        <div>
+            <div class="section-heading">
+                <h3>Notifikationer & Beskeder</h3>
+            </div>
+            <div class="card notifications-card">
+                <div class="notification-list">
+                    <div class="notification-item">
+                        <div class="notif-icon yellow">♥</div>
+                        <div class="notif-body">
+                            <div class="notif-header">
+                                <strong>Nyt match!</strong>
+                                <span class="notif-time">2m siden</span>
+                            </div>
+                            <p>En bruger har lige liket din bolig i Hellerup. Se hvem det er.</p>
+                        </div>
+                    </div>
+                    <div class="notification-item">
+                        <div class="notif-avatar"></div>
+                        <div class="notif-body">
+                            <div class="notif-header">
+                                <strong>Sarah Jensen</strong>
+                                <span class="notif-time">45m siden</span>
+                            </div>
+                            <p><em>"Hej Mads, hvornår passer det dig at vi kommer forbi og ser boligen?"</em></p>
+                        </div>
+                    </div>
+                    <div class="notification-item">
+                        <div class="notif-icon blue">📢</div>
+                        <div class="notif-body">
+                            <div class="notif-header">
+                                <strong>System Opdatering</strong>
+                                <span class="notif-time">3t siden</span>
+                            </div>
+                            <p>Vi har optimeret søgealgoritmen for din boligtype i dit område.</p>
+                        </div>
+                    </div>
+                    <div class="notification-item">
+                        <div class="notif-icon gold">⭐</div>
+                        <div class="notif-body">
+                            <div class="notif-header">
+                                <strong>Anbefaling</strong>
+                                <span class="notif-time">1 dag siden</span>
+                            </div>
+                            <p>Vi har fundet 3 nye boliger der matcher dine kriterier perfekt.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="see-all">Se alle aktiviteter</div>
+            </div>
+        </div>
+ 
+    </div>
+ 
+    
+    <div class="stats-row">
+        <div class="stat-card">
+            <label>Visninger i alt</label>
+            <span class="stat-value">14.802</span>
+            <p class="stat-sub positive">↗ +12% fra sidste måned</p>
+        </div>
+        <div class="stat-card">
+            <label>Aktive samtaler</label>
+            <span class="stat-value">8</span>
+            <p class="stat-sub">2 ubesvarede</p>
+        </div>
+        <div class="stat-card">
+            <label>Gennemsnitlig tid</label>
+            <span class="stat-value">18 dage</span>
+            <p class="stat-sub">På markedet</p>
+        </div>
+        <div class="stat-card">
+            <label>Kvalificerede leads</label>
+            <span class="stat-value">12</span>
+            <p class="stat-sub highlight">Klar til fremvisning</p>
+        </div>
+    </div>
+ 
+</div>
+    </main>
+    
+</body>
+</html>

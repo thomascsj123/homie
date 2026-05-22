@@ -1,0 +1,479 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-farve: #FFC73A;
+    --overskrift-farve: #201B12;
+    --tekst-farve: #5D5F5F;
+    --overskrift-size: 4em;
+    --underteskt-line-height: 40px;
+    --undertekst-size: 25px;
+}
+
+main {
+    display: flex;
+    flex-direction: row;
+}
+
+.sidebar {
+    background-color: #FDF2E3;
+    height: 100vh;
+    width: 15vw;
+    display: flex;
+    flex-direction: column;
+    padding-top: 30px;
+    padding-left: 30px;
+    padding-right: 30px;
+}
+
+.dashboard {
+    background-color: #FFF8F2;
+    height: 100vh;
+    width: 85%;
+}
+
+#homielogo {
+    color: #785A00;
+}
+
+#velkommen {
+    color: #4F4634;
+}
+
+.menu {
+    display: flex;
+    flex-direction: column;
+}
+
+.knap {
+    display: flex;
+    cursor: pointer;
+    color: #705400;
+    font-weight: 600;
+    align-items: center;
+    gap: 20px;
+
+    padding: 12px 20px;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+}
+
+.knap:hover {
+    background-color: #FFC73A;
+    
+}
+
+.menuknapper {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding-top: 100px;
+}
+
+.knap-dashboard {
+    display: flex;
+    cursor: pointer;
+    color: #705400;
+    font-weight: 600;
+    align-items: center;
+    gap: 20px;
+    background-color: #FFC73A;
+    padding: 12px 20px;
+    border-radius: 12px;
+    align-items: flex-start;
+}
+
+.bottommenu {
+    margin-top: auto;
+    padding-bottom: 40px;
+    
+
+}
+
+.bottomknap {
+    display: flex;
+    cursor: pointer;
+    color: #705400;
+    font-weight: 600;
+    align-items: center;
+    gap: 20px;
+
+    padding: 12px 20px;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+
+    
+}
+
+.bottomknap:hover {
+    background-color: #e7e7e7;
+    
+}
+
+
+.dashboard {
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+}
+ 
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 36px 40px 24px 40px;
+}
+ 
+.topbar-title h2 {
+    font-size: 2rem;
+    font-weight: 800;
+    color: #201B12;
+}
+ 
+.topbar-title p {
+    color: #5D5F5F;
+    font-size: 0.95rem;
+    margin-top: 4px;
+}
+ 
+.topbar-user {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+ 
+.topbar-user-info {
+    text-align: right;
+}
+ 
+.topbar-user-info strong {
+    display: block;
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: #201B12;
+}
+ 
+.topbar-user-info span {
+    font-size: 0.8rem;
+    color: #5D5F5F;
+}
+ 
+.topbar-avatar {
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    background: #e0c97a;
+    background-image: url('https://i.pravatar.cc/46?img=11');
+    background-size: cover;
+    border: 2px solid #FFC73A;
+}
+ 
+
+.dashboard-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    padding: 0 40px 32px 40px;
+    flex: 1;
+}
+ 
+
+.section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 14px;
+}
+ 
+.section-heading h3 {
+    font-size: 1.1rem;
+    font-weight: 800;
+    color: #201B12;
+}
+ 
+.badge {
+    background-color: #FFC73A;
+    color: #201B12;
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 3px 10px;
+    border-radius: 20px;
+}
+ 
+
+.card {
+    background: #fff;
+    border-radius: 20px;
+    padding: 24px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.05);
+}
+ 
+
+.property-card {
+    display: flex;
+    flex-direction: column;
+}
+ 
+.property-image {
+    width: 100%;
+    height: 300px;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #c8a96e, #e8c97a);
+    position: relative;
+    overflow: hidden;
+    
+}
+ 
+.property-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 14px;
+}
+ 
+.matches-pill {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background: rgba(255, 255, 255, 0.92);
+    border-radius: 20px;
+    padding: 5px 14px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: #201B12;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+ 
+.matches-pill span {
+    color: #FFC73A;
+}
+ 
+.property-details {
+    margin-top: 18px;
+}
+ 
+.property-price-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+ 
+.property-price {
+    font-size: 1.6rem;
+    font-weight: 800;
+    color: #201B12;
+}
+ 
+.edit-btn {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: #705400;
+    cursor: pointer;
+    background: none;
+    border: none;
+}
+ 
+.property-address {
+    font-size: 0.85rem;
+    color: #5D5F5F;
+    margin-top: 4px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+ 
+.property-divider {
+    border: none;
+    border-top: 1px solid #f0e8da;
+    margin: 14px 0;
+}
+ 
+.property-stats {
+    display: flex;
+    gap: 32px;
+}
+ 
+.property-stat label {
+    display: block;
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    color: #5D5F5F;
+    text-transform: uppercase;
+}
+ 
+.property-stat strong {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: #201B12;
+}
+ 
+.property-metrics {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-top: 14px;
+}
+ 
+.metric-box {
+    background: #FFF8F2;
+    border-radius: 12px;
+    padding: 14px 16px;
+}
+ 
+.metric-box label {
+    font-size: 0.75rem;
+    color: #5D5F5F;
+}
+ 
+.metric-box strong {
+    display: block;
+    font-size: 1.3rem;
+    font-weight: 800;
+    color: #201B12;
+    margin-top: 2px;
+}
+ 
+
+.notifications-card {
+    display: flex;
+    flex-direction: column;
+}
+ 
+.notification-list {
+    display: flex;
+    flex-direction: column;
+}
+ 
+.notification-item {
+    display: flex;
+    gap: 14px;
+    padding: 14px 0;
+    border-bottom: 1px solid #f0e8da;
+}
+ 
+.notification-item:last-child {
+    border-bottom: none;
+}
+ 
+.notif-icon {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1rem;
+    flex-shrink: 0;
+}
+ 
+.notif-icon.yellow { background: #FFC73A; }
+.notif-icon.blue   { background: #D4EDFF; }
+.notif-icon.gold   { background: #FFF0C0; }
+ 
+.notif-avatar {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    flex-shrink: 0;
+    background: #e0c97a url('https://i.pravatar.cc/38?img=5') center/cover;
+}
+ 
+.notif-body {
+    flex: 1;
+}
+ 
+.notif-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+ 
+.notif-header strong {
+    font-size: 0.88rem;
+    font-weight: 700;
+    color: #201B12;
+}
+ 
+.notif-time {
+    font-size: 0.75rem;
+    color: #5D5F5F;
+}
+ 
+.notif-body p {
+    font-size: 0.82rem;
+    color: #5D5F5F;
+    margin-top: 3px;
+    line-height: 1.45;
+}
+ 
+.notif-body p em {
+    font-style: italic;
+    color: #4F4634;
+}
+ 
+.see-all {
+    text-align: center;
+    margin-top: 14px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: #A07800;
+    cursor: pointer;
+}
+ 
+
+.stats-row {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    padding: 0 40px 40px 40px;
+}
+ 
+.stat-card {
+    background: #fff;
+    border-radius: 20px;
+    padding: 22px 24px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.05);
+}
+ 
+.stat-card label {
+    display: block;
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    color: #5D5F5F;
+}
+ 
+.stat-card .stat-value {
+    font-size: 1.9rem;
+    font-weight: 800;
+    color: #201B12;
+    margin-top: 6px;
+    display: block;
+}
+ 
+.stat-card .stat-sub {
+    font-size: 0.78rem;
+    color: #5D5F5F;
+    margin-top: 4px;
+}
+ 
+.stat-card .stat-sub.positive {
+    color: #3a8a3a;
+}
+ 
+.stat-card .stat-sub.highlight {
+    color: #A07800;
+    font-weight: 600;
+}
