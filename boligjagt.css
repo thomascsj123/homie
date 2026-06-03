@@ -360,9 +360,7 @@ main {
     text-decoration: none;
 }
 
-/* ===========================
-   LAPTOP
-=========================== */
+/*Responsiv til laptop*/
 
 @media (max-width: 1600px) {
 
