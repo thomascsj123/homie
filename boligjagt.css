@@ -359,3 +359,52 @@ main {
 .menuknapper a {
     text-decoration: none;
 }
+
+/* ===========================
+   LAPTOP
+=========================== */
+
+@media (max-width: 1600px) {
+
+    .house-card {
+        width: 320px;
+        height: 570px;
+    }
+
+    .house-info {
+        padding: 20px;
+    }
+
+    .house-info h2 {
+        font-size: 1.7rem;
+        left: 20px;
+    }
+
+    .location {
+        left: 20px;
+        font-size: 0.9rem;
+    }
+
+    .price-row h3 {
+        font-size: 1.6rem;
+    }
+
+    .details {
+        font-size: 0.9rem;
+    }
+
+    .action-buttons {
+        gap: 20px;
+    }
+
+    .action-buttons button {
+        width: 60px;
+        height: 60px;
+        font-size: 1.5rem;
+    }
+
+    .message-popup {
+        width: 280px;
+    }
+
+}

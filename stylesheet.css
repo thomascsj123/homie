@@ -612,3 +612,358 @@
     color: #9CA3AF;
 }
 
+/* ===========================
+   LAPTOP
+=========================== */
+
+@media (max-width: 1600px) {
+
+    .hvorfor-sektion {
+        padding-left: 75px;
+        padding-right: 75px;
+    }
+
+    .whiteboxes {
+        gap: 25px;
+    }
+
+    .whitebox {
+        width: 380px;
+    }
+
+    .boxoverskrift {
+        font-size: 20px;
+    }
+
+    .boxundertekst {
+        font-size: 17px;
+    }
+
+    .boxgrid,
+    .boxgrid2 {
+        gap: 25px;
+    }
+
+    .hvidbox {
+        padding: 30px;
+    }
+
+    .hvidboksbillede img {
+        width: 260px;
+    }
+
+    #hvidboksoverskrift {
+        font-size: 30px;
+    }
+
+    #hvidboksundertekst {
+        font-size: 18px;
+        line-height: 30px;
+    }
+
+    .gulboxoverskrift {
+        font-size: 26px;
+    }
+
+    .gulboxunderskrift {
+        font-size: 18px;
+        line-height: 30px;
+    }
+
+    .hvidbox2overskrift,
+    .sortboxoverskrift {
+        font-size: 24px;
+    }
+
+    .hvidboxflex2,
+    .sortboxflex2 {
+        font-size: 17px;
+    }
+
+    .sortboxflex2 img {
+        width: 150px;
+    }
+
+    .anmeldelse {
+        max-width: 550px;
+    }
+
+    #anmeldelsetekst {
+        font-size: 18px;
+    }
+
+    .sortfirkant {
+        max-width: 850px;
+    }
+
+    .sortfirkanth1 {
+        font-size: 2.5rem;
+    }
+
+    .footerflex {
+        padding-left: 75px;
+        padding-right: 75px;
+    }
+
+}
+
+/* ===========================
+   TABLET
+=========================== */
+
+@media (max-width: 1200px) {
+
+    .whiteboxes {
+        flex-wrap: wrap;
+    }
+
+    .whitebox {
+        width: 100%;
+        max-width: 500px;
+    }
+
+    .boxgrid,
+    .boxgrid2 {
+        flex-direction: column;
+    }
+
+    .hvorfor-sektion {
+        padding-left: 50px;
+        padding-right: 50px;
+    }
+
+    .anmeldelsesbokse {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .footerflex {
+        padding-left: 50px;
+        padding-right: 50px;
+    }
+
+}
+
+/* ===========================
+   MOBILE
+=========================== */
+
+@media (max-width: 768px) {
+
+    :root {
+        --overskrift-size: 2.5em;
+        --undertekst-size: 18px;
+    }
+
+    br {
+        display: none;
+    }
+
+    .forsidesektion {
+        height: auto;
+        min-height: 100vh;
+        padding: 120px 20px 80px;
+    }
+
+    .forsideheader {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .homielogo {
+        font-size: 2rem;
+    }
+
+    .knapper {
+        margin-right: 0;
+        font-size: 1rem;
+    }
+
+    .opretdig {
+        padding-right: 15px;
+    }
+
+    .forsideh1 {
+        font-size: 2.8rem;
+        line-height: 1.2;
+    }
+
+    .forsideh3 {
+        font-size: 1.5rem;
+    }
+
+    .vector img {
+        width: 120px;
+        height: auto;
+    }
+
+    .undersektiontekst,
+    .hvorfor-p,
+    .anmeldelser-p {
+        font-size: 18px;
+        line-height: 1.6;
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .whiteboxes {
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+        padding-top: 50px;
+        padding-bottom: 50px;
+    }
+
+    .whitebox {
+        width: 95%;
+        height: auto;
+        padding: 30px 20px;
+    }
+
+    .boxoverskrift {
+        text-align: center;
+        font-size: 24px;
+    }
+
+    .boxundertekst {
+        font-size: 18px;
+        line-height: 1.6;
+    }
+
+    .hvorfor-sektion {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .boxgrid,
+    .boxgrid2 {
+        flex-direction: column;
+        gap: 25px;
+        padding-top: 50px;
+    }
+
+    .hvidbox,
+    .gulbox,
+    .hvidbox2,
+    .sortbox {
+        width: 100%;
+        height: auto;
+    }
+
+    .hvidbox {
+        flex-direction: column;
+        padding: 30px 20px;
+        text-align: center;
+    }
+
+    .hvidboksbillede img {
+        width: 100%;
+        max-width: 300px;
+        margin-top: 30px;
+    }
+
+    #hvidboksoverskrift {
+        font-size: 28px;
+    }
+
+    #hvidboksundertekst {
+        font-size: 18px;
+        line-height: 1.6;
+    }
+
+    .gulbox {
+        padding: 25px;
+    }
+
+    .gulboxoverskrift {
+        font-size: 26px;
+    }
+
+    .gulboxunderskrift {
+        font-size: 18px;
+        line-height: 1.6;
+    }
+
+    .hvidboxflex1,
+    .hvidboxflex2,
+    .sortboxflex1,
+    .sortboxflex2 {
+        flex-direction: column;
+        padding: 25px;
+    }
+
+    .hvidbox2overskrift,
+    .sortboxoverskrift {
+        padding-left: 0;
+        padding-top: 15px;
+    }
+
+    .sortboxflex2 img {
+        width: 150px;
+        padding-left: 0;
+        padding-top: 20px;
+    }
+
+    .anmeldelser {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .anmeldelsesbokse {
+        flex-direction: column;
+        gap: 25px;
+        padding-top: 50px;
+        padding-bottom: 75px;
+    }
+
+    .anmeldelse {
+        height: auto;
+    }
+
+    #anmeldelsetekst {
+        font-size: 18px;
+        line-height: 1.6;
+    }
+
+    .bundsektion {
+        padding: 50px 20px;
+    }
+
+    .sortfirkant {
+        padding: 40px 20px;
+        height: auto;
+    }
+
+    .sortfirkanth1 {
+        font-size: 2rem;
+        text-align: center;
+    }
+
+    .sortfirkant p {
+        font-size: 18px;
+    }
+
+    .sortfirkantknapper {
+        flex-direction: column;
+        width: 100%;
+        gap: 15px;
+    }
+
+    .komigang,
+    .sehvordan {
+        width: 100%;
+    }
+
+    .footerflex {
+        flex-direction: column;
+        gap: 50px;
+        padding: 50px 20px;
+    }
+
+    .footerrightflex {
+        margin-left: 0;
+        flex-direction: column;
+        gap: 40px;
+    }
+}
+
