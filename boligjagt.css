@@ -94,6 +94,10 @@ main {
 
 }
 
+.bottommenu a {
+    text-decoration: none;
+}
+
 .bottomknap {
     display: flex;
     cursor: pointer;
@@ -112,4 +116,246 @@ main {
 .bottomknap:hover {
     background-color: #e7e7e7;
     
+}
+
+.dashboard {
+    background-color: #FFF8F2;
+    height: 100vh;
+    width: 85vw;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.swipe-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+
+.house-card {
+    width: 360px;
+    height: 640px;
+    background: white;
+    border-radius: 30px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+
+    position: relative;
+
+    transition: transform 0.4s ease,
+                opacity 0.4s ease;
+}
+
+.house-card img {
+    width: 100%;
+    height: 70%;
+    object-fit: cover;
+    display: block;
+}
+
+.house-info {
+    padding: 25px;
+}
+
+.location,
+.house-info h2 {
+    position: absolute;
+    left: 25px;
+    z-index: 2;
+    color: white;
+    text-shadow: 0 2px 10px rgba(0,0,0,0.6);
+}
+
+.house-info h2 {
+    top: calc(70% - 55px);
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+.location {
+    top: calc(70% - 80px);
+    font-weight: 500;
+    color: rgba(255,255,255,0.9);
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+
+    display: flex;
+    align-items: center;
+}
+
+.location img {
+    width: 14px;
+    height: 14px;
+    object-fit: contain;
+    flex-shrink: 0;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.house-card::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 70%; /* kun billed-området */
+
+    z-index: 1;
+
+    background: linear-gradient(
+        to top,
+        rgba(0,0,0,0.55),
+        rgba(0,0,0,0.0) 60%
+    );
+}
+
+.price-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.price-row h3 {
+    color: #9C7600;
+    font-size: 2rem;
+}
+
+.details {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    color: #666;
+    font-weight: 600;
+}
+
+.action-buttons {
+    display: flex;
+    gap: 30px;
+}
+
+.action-buttons button {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    border: none;
+    font-size: 1.8rem;
+    cursor: pointer;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+
+    transition: transform 0.2s ease;
+}
+
+.action-buttons button:hover {
+    transform: scale(1.1);
+}
+
+.dislike {
+    background: white;
+    color: #ff4d4d;
+}
+
+.message {
+    background: #FFC73A;
+    color: white;
+}
+
+.like {
+    background: white;
+    color: teal;
+}
+
+/* Animationer */
+
+.swipe-right {
+    transform: translateX(600px) rotate(25deg);
+    opacity: 0;
+}
+
+.swipe-left {
+    transform: translateX(-600px) rotate(-25deg);
+    opacity: 0;
+}
+
+.message-popup {
+    position: absolute;
+    bottom: 140px;
+
+    width: 320px;
+
+    background: white;
+    padding: 20px;
+    border-radius: 24px;
+
+    box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+
+    opacity: 0;
+    pointer-events: none;
+
+    transform: translateY(20px);
+
+    transition: all 0.3s ease;
+
+    z-index: 20;
+}
+
+.message-popup.active {
+    opacity: 1;
+    pointer-events: all;
+    transform: translateY(0);
+}
+
+.message-popup textarea {
+    resize: none;
+
+    width: 100%;
+    height: 120px;
+
+    border: 2px solid #eee;
+    border-radius: 16px;
+
+    padding: 15px;
+
+    font-size: 1rem;
+
+    outline: none;
+
+    transition: border 0.2s ease;
+}
+
+.message-popup textarea:focus {
+    border-color: #FFC73A;
+}
+
+.message-popup button {
+    border: none;
+
+    background: #FFC73A;
+    color: white;
+
+    padding: 14px;
+
+    border-radius: 14px;
+
+    font-weight: 700;
+    cursor: pointer;
+
+    transition: transform 0.2s ease;
+}
+
+.message-popup button:hover {
+    transform: scale(1.02);
+}
+
+.menuknapper a {
+    text-decoration: none;
 }

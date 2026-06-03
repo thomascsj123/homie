@@ -1,0 +1,339 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+body {
+    background: #FFF8F2;
+    color: #201B12;
+}
+
+main {
+    display: flex;
+}
+
+.chat-layout {
+    width: 85vw;
+    height: 100vh;
+
+    display: flex;
+}
+
+.conversation-panel {
+    width: 28%;
+    border-right: 1px solid #e4d8c8;
+
+    background: white;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.conversation-header {
+    padding: 30px;
+    border-bottom: 1px solid #e4d8c8;
+}
+
+.conversation-header h2 {
+    margin-bottom: 20px;
+}
+
+.conversation-header input {
+    width: 100%;
+
+    padding: 14px 18px;
+
+    border: none;
+    border-radius: 14px;
+
+    background: #F6EFE6;
+}
+
+.conversation-list {
+    overflow-y: auto;
+}
+
+.conversation {
+    display: flex;
+    gap: 16px;
+
+    padding: 20px;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.conversation:hover {
+    background: #faf3ea;
+}
+
+.conversation.active {
+    background: #fff4d5;
+    border-left: 4px solid #FFC73A;
+}
+
+.conversation img {
+    width: 60px;
+    height: 60px;
+
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.conversation-info {
+    flex: 1;
+}
+
+.conversation-top {
+    display: flex;
+    justify-content: space-between;
+}
+
+.house-name {
+    color: #785A00;
+    font-size: 0.9rem;
+    margin: 4px 0;
+}
+
+.last-message {
+    color: #777;
+    font-size: 0.95rem;
+}
+
+.chat-window {
+    flex: 1;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.chat-header {
+    height: 90px;
+
+    padding: 0 30px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    border-bottom: 1px solid #e4d8c8;
+
+    background: white;
+}
+
+.chat-user {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.chat-user img {
+    width: 60px;
+    height: 60px;
+
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.chat-user p {
+    color: #785A00;
+}
+
+.chat-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.chat-actions button {
+    width: 42px;
+    height: 42px;
+
+    border: none;
+    border-radius: 50%;
+
+    background: #F6EFE6;
+
+    cursor: pointer;
+}
+
+.messages {
+    flex: 1;
+
+    padding: 30px;
+
+    overflow-y: auto;
+
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.message {
+    max-width: 70%;
+
+    padding: 18px;
+
+    border-radius: 22px;
+
+    position: relative;
+}
+
+.message p {
+    line-height: 1.5;
+}
+
+.message span {
+    display: block;
+
+    margin-top: 10px;
+
+    font-size: 0.75rem;
+}
+
+.received {
+    background: white;
+    align-self: flex-start;
+}
+
+.sent {
+    background: #FFC73A;
+    align-self: flex-end;
+}
+
+.chat-input-area {
+    padding: 20px;
+
+    display: flex;
+    align-items: center;
+    gap: 14px;
+
+    border-top: 1px solid #e4d8c8;
+
+    background: white;
+}
+
+.chat-input-area input {
+    flex: 1;
+
+    border: none;
+
+    padding: 16px 18px;
+
+    border-radius: 18px;
+
+    background: #F6EFE6;
+
+    outline: none;
+}
+
+.chat-input-area button {
+    width: 48px;
+    height: 48px;
+
+    border: none;
+    border-radius: 16px;
+
+    background: #F6EFE6;
+
+    cursor: pointer;
+}
+
+.send-btn {
+    background: #FFC73A !important;
+}
+
+.property-panel {
+    width: 320px;
+
+    border-left: 1px solid #e4d8c8;
+
+    background: #FDF2E3;
+
+    padding: 24px;
+}
+
+.property-image {
+    width: 100%;
+    height: 220px;
+
+    object-fit: cover;
+
+    border-radius: 24px;
+}
+
+.property-content h3 {
+    margin-top: 20px;
+    font-size: 1.5rem;
+}
+
+.property-content p {
+    color: #666;
+    margin-top: 8px;
+}
+
+.property-price {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-top: 24px;
+}
+
+.property-price span {
+    font-weight: 700;
+    color: #785A00;
+}
+
+.match {
+    background: #fff0c2;
+
+    color: #785A00;
+
+    padding: 8px 12px;
+
+    border-radius: 999px;
+
+    font-size: 0.85rem;
+}
+
+.property-details {
+    margin-top: 30px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.detail-box {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.detail-box span {
+    background: white;
+
+    padding: 12px;
+
+    border-radius: 14px;
+}
+
+.full-button {
+    margin-top: 40px;
+
+    width: 100%;
+
+    padding: 18px;
+
+    border: none;
+    border-radius: 18px;
+
+    background: #FFC73A;
+
+    font-weight: 700;
+
+    cursor: pointer;
+}

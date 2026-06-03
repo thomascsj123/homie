@@ -74,6 +74,10 @@ main {
     padding-top: 100px;
 }
 
+.menuknapper a {
+    text-decoration: none;
+}
+
 .knap-dashboard {
     display: flex;
     cursor: pointer;
@@ -92,6 +96,10 @@ main {
     padding-bottom: 40px;
     
 
+}
+
+.bottommenu a {
+    text-decoration: none;
 }
 
 .bottomknap {
@@ -168,7 +176,7 @@ main {
     height: 46px;
     border-radius: 50%;
     background: #e0c97a;
-    background-image: url('https://i.pravatar.cc/46?img=11');
+    background-image: url('img/jakobjensen.webp');
     background-size: cover;
     border: 2px solid #FFC73A;
 }
@@ -386,7 +394,7 @@ main {
     height: 38px;
     border-radius: 50%;
     flex-shrink: 0;
-    background: #e0c97a url('https://i.pravatar.cc/38?img=5') center/cover;
+    background: #e0c97a url('img/sofieeriksen.webp') center/cover;
 }
  
 .notif-body {

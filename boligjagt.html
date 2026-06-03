@@ -6,6 +6,7 @@
     <title>Boligjagt</title>
 
     <link rel="stylesheet" href="boligjagt.css">
+    <script src="boligjagt.js"></script>
 
     <!--Fonte-->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -22,9 +23,10 @@
             <div class="menu">
 
                 <div class="menuknapper">
-                    <div class="knap"><img src="img/dashboard.png" alt=""><p>Dashboard</p></div>
+                    <a href="dashboard.html"><div class="knap"><img src="img/dashboard.png" alt=""><p>Dashboard</p></div></a>
                     <div class="knap-dashboard"><img src="img/boligjagt.png" alt=""><p>Boligjagt</p></div>
-                    <div class="knap"><img src="img/profil.png" alt=""><p>Profil</p></div>
+                    <a href="beskeder.html"><div class="knap"><img src="img/chatmenu.png" alt=""><p>Beskeder</p></div></a>
+                    <a href="#"><div class="knap"><img src="img/profil.png" alt=""><p>Profil</p></div></a>
                 </div>
                 
                     
@@ -32,10 +34,63 @@
 
                     <div class="bottommenu">
                         <div class="bottomknap"><img src="img/indstillinger.png" alt=""><p>Indstillinger</p></div>
-                        <div class="bottomknap"><img src="img/logud.png" alt=""><p>Log ud</p></div>
+                        <a href="index.html"><div class="bottomknap"><img src="img/logud.png" alt=""><p>Log ud</p></div></a>
                     </div>
 
         </div>
+
+        <div class="dashboard">
+
+    <div class="swipe-container">
+
+        <div class="house-card" id="houseCard">
+
+            <img src="img/hus1.webp" alt="Bolig">
+
+            <div class="house-info">
+                <p class="location"><img src="img/pin.png" alt=""> Østerbro, København</p>
+
+                <h2>Østerbrogade 88</h2>
+
+                <div class="price-row">
+                    <div>
+                        <h3>8.450.000 kr.</h3>
+                        <p>Månedlig ydelse: 32.400 kr.</p>
+                    </div>
+
+                    <div class="details">
+                        <span>164 M²</span>
+                        <span>5 VÆR.</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="action-buttons">
+            <button class="dislike" id="dislikeBtn">✕</button>
+            <button class="message" id="messageBtn">
+    <img src="img/chaticon.png" alt="">
+</button>
+            <button class="like" id="likeBtn">❤</button>
+        </div>
+
+        <div class="message-popup" id="messagePopup">
+
+    <textarea 
+        id="messageInput"
+        placeholder="Skriv en besked..."
+    ></textarea>
+
+    <button id="sendMessageBtn">
+        Send besked
+    </button>
+
+</div>
+
+    </div>
+
+</div>
     </main>
     
 </body>

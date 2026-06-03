@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beskeder</title>
+
+    <link rel="stylesheet" href="dashboard.css">
+    <link rel="stylesheet" href="beskeder.css">
+
+    <!-- Fonte -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+
+    <script src="beskeder.js" defer></script>
+</head>
+<body>
+
+    <main>
+
+        <div class="sidebar">
+            <h1 id="homielogo">Homie</h1>
+            <p id="velkommen">Velkommen hjem</p>
+
+            <div class="menu">
+
+                <div class="menuknapper">
+                    <a href="dashboard.html"><div class="knap"><img src="img/dashboard.png" alt=""><p>Dashboard</p></div></a>
+                    <a href="boligjagt.html"><div class="knap"><img src="img/boligjagt.png" alt=""><p>Boligjagt</p></div></a>
+                    <a href="beskeder.html"><div class="knap-dashboard"><img src="img/chatmenu.png" alt=""><p>Beskeder</p></div></a>
+                    <a href="#"><div class="knap"><img src="img/profil.png" alt=""><p>Profil</p></div></a>
+                </div>
+                
+                    
+            </div>
+
+                    <div class="bottommenu">
+                        <div class="bottomknap"><img src="img/indstillinger.png" alt=""><p>Indstillinger</p></div>
+                        <a href="index.html"><div class="bottomknap"><img src="img/logud.png" alt=""><p>Log ud</p></div></a>
+                    </div>
+
+        </div>
+
+        <section class="chat-layout">
+
+            <div class="conversation-panel">
+
+                <div class="conversation-header">
+
+                    <h2>Beskeder</h2>
+
+                    <input type="text" placeholder="Søg i samtaler...">
+
+                </div>
+
+                <div class="conversation-list">
+
+                    <div class="conversation active">
+
+                        <img src="img/madsnielsen.webp" alt="">
+
+                        <div class="conversation-info">
+
+                            <div class="conversation-top">
+                                <h3>Mads Nielsen</h3>
+                                <span>14:12</span>
+                            </div>
+
+                            <p class="house-name">Østerbrogade 88</p>
+
+                            <p class="last-message">
+                                Hvornår er der mulighed for en fremvisning?
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="conversation">
+
+                        <img src="img/sofieeriksen.webp" alt="">
+
+                        <div class="conversation-info">
+
+                            <div class="conversation-top">
+                                <h3>Sofie Eriksen</h3>
+                                <span>I går</span>
+                            </div>
+
+                            <p class="house-name">Lejlighed på Østerbro</p>
+
+                            <p class="last-message">
+                                Tak for interessen!
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="chat-window">
+
+                <div class="chat-header">
+
+                    <div class="chat-user">
+
+                        <img src="img/madsnielsen.webp" alt="">
+
+                        <div>
+                            <h3>Mads Nielsen</h3>
+                            <p>Østerbrogade 88</p>
+                        </div>
+
+                    </div>
+
+                    <div class="chat-actions">
+
+                        <button>
+                            <span class="material-symbols-outlined">call</span>
+                        </button>
+
+                        <button>
+                            <span class="material-symbols-outlined">more_vert</span>
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <div class="messages" id="messages">
+
+                    <div class="message received">
+                        <p>
+                            Hej Jakob! Jeg er meget interesseret i din bolig. Hvornår er næste fremvisning?
+                        </p>
+                        <span>14:05</span>
+                    </div>
+
+                    <div class="message sent">
+                        <p>
+                            Hej Mads
+                        </p>
+                        <span>14:12</span>
+                    </div>
+
+                </div>
+
+                <div class="chat-input-area">
+
+                    <button>
+                        <span class="material-symbols-outlined">add_circle</span>
+                    </button>
+
+                    <input 
+                        type="text" 
+                        id="chatInput"
+                        placeholder="Skriv din besked her..."
+                    >
+
+                    <button id="sendBtn" class="send-btn">
+                        <span class="material-symbols-outlined">send</span>
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="property-panel">
+
+                <img 
+                    class="property-image"
+                    src="img/hus1.webp"
+                    alt=""
+                >
+
+                <div class="property-content">
+
+                    <h3>Østerbrogade 88</h3>
+
+                    <p>Østerbrogade 88, København Ø</p>
+
+                    <div class="property-price">
+                        <span>8.495.000 kr.</span>
+                        <div class="match">94% Match</div>
+                    </div>
+
+                    <div class="property-details">
+
+                        <div class="detail-box">
+                            <span class="material-symbols-outlined">square_foot</span>
+                            <div>
+                                <p>Areal</p>
+                                <h4>164 m²</h4>
+                            </div>
+                        </div>
+
+                        <div class="detail-box">
+                            <span class="material-symbols-outlined">bed</span>
+                            <div>
+                                <p>Værelser</p>
+                                <h4>5 værelser</h4>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <button class="full-button">
+                        Se fuld boligannonce
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+</html>

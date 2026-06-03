@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Login</title>
+    <meta name="description" content="Homie er en moderne boligplatform, der gør det nemt at matche med andre boligkøbere og boligsælgere ud fra dine præferencer" />
+    <title>Homie - Login</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -35,17 +36,27 @@
                     
 
                     <p class="inputsp">E-mail adresse</p>
-                    <input type="text" class="custom-input" placeholder="navn@eksempel.dk">
+                    <input
+                        type="email"
+                        id="email"
+                        class="custom-input"
+                        placeholder="navn@eksempel.dk">
 
                     <p class="inputsp">Adgangskode</p>
-                    <input type="text" class="custom-input" placeholder="********">
+                    <input
+                        type="password"
+                        id="password"
+                        class="custom-input"
+                        placeholder="********">
                 </div>
 
                 
 
-                <button class="opretkonto">Log ind</button>
+                <button id="loginBtn" class="opretkonto">
+                    Log ind
+                </button>
 
-                <p class="konto">Har du ikke en konto? <a href="#"><span class="logindher">Opret dig her</span></a></p>
+                <p class="konto">Har du ikke en konto? <a href="registrer.html"><span class="logindher">Opret dig her</span></a></p>
         </div>
     </main>
 
@@ -80,5 +91,7 @@
         
     </footer>
 
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="login.js"></script>
 </body>
 </html>
